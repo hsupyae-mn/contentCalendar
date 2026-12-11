@@ -1,0 +1,39 @@
+###Find All Content
+GET http://localhost:8080/api/content
+
+###Get Content by ID
+GET http://localhost:8080/api/content
+
+###Create new Content
+POST  http://localhost:8080/api/content
+Content-Type: application/json
+
+{
+  "id": 3,
+  "title": "My Second Blog post",
+  "desc": "My Second blog post",
+  "status": "IDEA",
+  "contentType": "ARTICLE",
+  "dateCreated": "2026-12-07T13:33:42.2121731",
+  "dateUpdated": null,
+  "url": ""
+}
+
+
+###Update existing Content
+PUT  http://localhost:8080/api/content/99
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "My First Post!!!",
+  "desc": "My First Post!!!",
+  "status": "IDEA",
+  "contentType": "ARTICLE",
+  "dateCreated": "2026-12-07T13:33:42.2121731",
+  "dateUpdated":"2026-12-07T13:33:42.2121731",
+  "url": "http://localhost:8080/my-first-blog-post"
+}
+
+###DELETE BY ID
+ DELETE  http://localhost:8080/api/content/3

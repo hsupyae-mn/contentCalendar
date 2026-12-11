@@ -1,0 +1,21 @@
+
+[
+  {
+    "title": "Learn Spring Boot",
+    "desc": "Study Spring Data JPA",
+    "status": "IDEA",
+    "contentType": "ARTICLE",
+    "dateCreated": "2026-12-10T10:00:00",
+    "dateUpdated": "2026-12-10T10:00:00",
+    "url": "https://spring.io"
+  },
+  {
+    "title": "Build a Java Project",
+    "desc": "Practice Java",
+    "status": "In_PROGRESS",
+    "contentType": "VIDEO",
+    "dateCreated": "2026-12-10T11:00:00",
+    "dateUpdated": "2026-12-10T11:00:00",
+    "url": "https://youtube.com"
+  }
+]
